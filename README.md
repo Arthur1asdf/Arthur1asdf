@@ -10,9 +10,9 @@ Always tinkering, always learning, and always looking for ways to make things 1%
 <p align="left">
 <a href="https://www.linkedin.com/in/arthteng/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-Arthur%20Teng-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
 
-<a href="discord.gg/AjrAjhTKjm" target="_blank">
+<!-- <a href="discord.gg/AjrAjhTKjm" target="_blank">
   <img src="https://img.shields.io/badge/Discord-Chibo-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
+</a> -->
 
 <a href="https://arthurteng.dev/" target="_blank">
   <img src="https://img.shields.io/badge/Website-arthurteng.dev-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
